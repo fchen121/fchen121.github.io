@@ -1,0 +1,75 @@
+:root {
+  color-scheme: light;
+  --ink: #202326;
+  --muted: #626970;
+  --line: #e3e5e7;
+  --link: #294a5c;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 2rem; }
+body { margin: 0; background: #fff; color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-size: 1rem; line-height: 1.6; }
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .22em; }
+a:hover { color: #0b2637; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 5px; border-radius: 1px; }
+.site-shell { width: min(1220px, 100%); margin: 0 auto; padding: 0 44px; }
+.site-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 32px; padding: 53px 0 61px; }
+.name { display: inline-block; color: var(--ink); text-decoration: none; font-size: 1.95rem; line-height: 1.2; font-weight: 650; letter-spacing: -.035em; }
+.identity p { margin: 13px 0 0; color: var(--muted); font-size: 1rem; }
+nav { display: flex; gap: 27px; padding-top: 5px; }
+nav a { color: var(--ink); font-size: 1rem; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+h1 { margin: 0 0 28px; font-size: 1.3rem; font-weight: 600; letter-spacing: -.02em; }
+.project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 29px; align-items: start; }
+.project-image { display: block; height: 270px; overflow: hidden; background: #f3f4f5; }
+.project-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.project-image .smolvla-image { object-position: center 50%; }
+.project-image .car-image { object-position: center 100%; }
+.smartwake-image { padding: 18px; background: #f3f4f6; }
+.smartwake-image img { object-fit: contain; }
+.project-copy { padding-top: 20px; }
+.project h2 { font-size: 1.24rem; font-weight: 600; line-height: 1.35; letter-spacing: -.02em; margin: 0 0 8px; }
+.project h2 a { color: var(--ink); text-decoration: none; }
+.project h2 a:hover { text-decoration: underline; }
+.project p { margin: 14px 0 0; font-size: 1rem; line-height: 1.65; }
+.project .project-meta { margin-top: 0; min-height: 2.9em; font-size: .875rem; line-height: 1.45; color: var(--muted); }
+.project-links { display: flex; flex-wrap: wrap; gap: 7px 18px; margin-top: 19px; }
+.project-links a { font-size: .9375rem; font-weight: 500; }
+.project-links span { color: var(--muted); font-size: .875rem; font-weight: 400; }
+.lab-resources { margin-top: 17px; font-size: .875rem; }
+.lab-resources summary { cursor: pointer; color: var(--link); width: fit-content; }
+.lab-resources ul { padding: 4px 0 0; list-style: none; margin: 0; }
+.lab-resources li { padding: 11px 0; border-bottom: 1px solid var(--line); }
+.lab-resources li span { display: block; margin-bottom: 3px; color: var(--muted); }
+.lab-resources li div { display: flex; gap: 16px; }
+.about { display: grid; grid-template-columns: 1fr 2fr; gap: 35px; border-top: 1px solid var(--line); margin-top: 78px; padding: 34px 0 0; }
+.about h2 { font-size: 1.3rem; font-weight: 600; letter-spacing: -.02em; margin: 0; }
+.about p { margin: 0 0 15px; max-width: 650px; }
+.about a { font-size: 1rem; }
+footer { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-top: 63px; padding: 23px 0 29px; border-top: 1px solid var(--line); font-size: .875rem; color: var(--muted); }
+footer a { color: var(--muted); }
+.skip-link { position: absolute; top: -100px; left: 12px; background: white; padding: 9px 13px; z-index: 10; }
+.skip-link:focus { top: 10px; }
+@media (max-width: 1000px) {
+  .site-shell { padding: 0 30px; }
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 45px 27px; }
+  .site-header { padding: 39px 0 48px; }
+  .project-image { height: 270px; }
+  .project .project-meta { min-height: 0; }
+}
+@media (max-width: 650px) {
+  .site-shell { padding: 0 23px; }
+  .site-header { display: block; padding: 31px 0 40px; }
+  .name { font-size: 1.8rem; }
+  .identity p { max-width: 290px; font-size: .9375rem; }
+  nav { padding-top: 23px; gap: 25px; }
+  h1 { margin-bottom: 22px; }
+  .project-grid { grid-template-columns: 1fr; gap: 43px; }
+  .project-image { height: auto; aspect-ratio: 1.45; }
+  .project-copy { padding-top: 17px; }
+  .project h2 { font-size: 1.25rem; }
+  .project p { margin-top: 12px; }
+  .project-links { margin-top: 15px; }
+  .about { grid-template-columns: 1fr; gap: 14px; margin-top: 53px; padding-top: 26px; }
+  footer { margin-top: 39px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
